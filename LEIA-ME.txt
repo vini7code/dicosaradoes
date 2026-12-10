@@ -1,0 +1,7 @@
+COMO USAR
+1. Ver o site: dê dois cliques em index.html.
+2. Colocar fotos: copie as imagens (jpg/png, de preferência até 300 KB) para a pasta "fotos".
+3. Editar produtos e textos: abra produtos.js no Bloco de Notas, mude os dados e salve. A primeira foto da lista é a principal.
+4. WhatsApp: em produtos.js, preencha "whatsapp" só com números (55 + DDD + número).
+5. Publicar: arraste TODA esta pasta em app.netlify.com/drop (ou suba no Vercel/GitHub Pages). Para atualizar, envie a pasta de novo.
+Não há preços: o cliente monta a lista e pede o orçamento pelo WhatsApp; o envio só acontece quando ele confirma na conversa.
